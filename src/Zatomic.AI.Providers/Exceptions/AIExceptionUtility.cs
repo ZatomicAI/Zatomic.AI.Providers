@@ -10,7 +10,6 @@ using Zatomic.AI.Providers.GoogleGemini;
 using Zatomic.AI.Providers.Groq;
 using Zatomic.AI.Providers.HuggingFace;
 using Zatomic.AI.Providers.IbmWatsonX;
-using Zatomic.AI.Providers.Inception;
 using Zatomic.AI.Providers.MicrosoftFoundry;
 using Zatomic.AI.Providers.Mistral;
 using Zatomic.AI.Providers.MoonshotAI;
@@ -72,11 +71,6 @@ namespace Zatomic.AI.Providers.Exceptions
 		public static AIException BuildIbmWatsonXAIException(Exception ex, IbmWatsonXChatRequest request, string responseJson = null)
 		{
 			return BuildAIException(ex, "IBM WatsonX", request.ModelId, request, responseJson);
-		}
-
-		public static AIException BuildInceptionAIException(Exception ex, InceptionChatRequest request, string responseJson = null)
-		{
-			return BuildAIException(ex, "Inception", request.Model, request, responseJson);
 		}
 
 		public static AIException BuildMicrosoftFoundryAIException(Exception ex, MicrosoftFoundryChatRequest request, string responseJson = null)
