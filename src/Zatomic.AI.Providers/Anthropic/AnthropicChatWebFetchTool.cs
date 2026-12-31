@@ -29,9 +29,6 @@ namespace Zatomic.AI.Providers.Anthropic
 		[JsonProperty("use_cache", NullValueHandling = NullValueHandling.Ignore)]
 		public bool? UseCache { get; set; }
 
-		[JsonProperty("user_location", NullValueHandling = NullValueHandling.Ignore)]
-		public AnthropicChatUserLocation UserLocation { get; set; }
-
 		public AnthropicChatWebFetchTool()
 		{
 			Type = AnthropicChatToolTypes.WebFetch20260318;

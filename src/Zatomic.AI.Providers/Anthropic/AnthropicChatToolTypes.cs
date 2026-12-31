@@ -6,6 +6,7 @@
 		public const string CodeExecution20250522 = "code_execution_20250522";
 		public const string CodeExecution20250825 = "code_execution_20250825";
 		public const string CodeExecution20260120 = "code_execution_20260120";
+		public const string CodeExecution20260521 = "code_execution_20260521";
 		public const string Computer20250124 = "computer_20250124";
 		public const string Computer20251124 = "computer_20251124";
 		public const string ComputerToolset20260801 = "computer_toolset_20260801";

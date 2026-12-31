@@ -31,6 +31,9 @@ namespace Zatomic.AI.Providers.Anthropic
 		[JsonProperty("middle_click", NullValueHandling = NullValueHandling.Ignore)]
 		public AnthropicChatComputerToolsetConfig MiddleClick { get; set; }
 
+		[JsonProperty("mouse_move", NullValueHandling = NullValueHandling.Ignore)]
+		public AnthropicChatComputerToolsetConfig MouseMove { get; set; }
+
 		[JsonProperty("right_click", NullValueHandling = NullValueHandling.Ignore)]
 		public AnthropicChatComputerToolsetConfig RightClick { get; set; }
 

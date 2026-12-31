@@ -4,7 +4,7 @@
 	{
 		public AnthropicChatCodeExecutionTool()
 		{
-			Type = AnthropicChatToolTypes.CodeExecution20260120;
+			Type = AnthropicChatToolTypes.CodeExecution20260521;
 		}
 	}
 }
