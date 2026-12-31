@@ -27,7 +27,7 @@ namespace Zatomic.AI.Providers.Anthropic
 				else if (type.StartsWith("text_editor_", StringComparison.Ordinal)) item = token.ToObject<AnthropicChatTextEditorTool>(serializer);
 				else if (type.StartsWith("web_fetch_", StringComparison.Ordinal)) item = token.ToObject<AnthropicChatWebFetchTool>(serializer);
 				else if (type.StartsWith("web_search_", StringComparison.Ordinal)) item = token.ToObject<AnthropicChatWebSearchTool>(serializer);
-				else throw new JsonSerializationException($"Unknown content type: {type}");
+				else throw new JsonSerializationException($"Unknown tool type: {type}");
 
 				items.Add(item);
 			}
