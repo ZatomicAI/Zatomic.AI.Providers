@@ -4,7 +4,7 @@
 	{
 		public AnthropicChatTextEditorTool()
 		{
-			Type = "text_editor_20250124";
+			Type = AnthropicChatToolTypes.TextEditor20250728;
 		}
 	}
 }

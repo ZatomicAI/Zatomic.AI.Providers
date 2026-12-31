@@ -19,7 +19,7 @@ namespace Zatomic.AI.Providers.Anthropic
 
 		public AnthropicChatWebSearchTool()
 		{
-			Type = "web_search_20250305";
+			Type = AnthropicChatToolTypes.WebSearch20250305;
 		}
 	}
 }

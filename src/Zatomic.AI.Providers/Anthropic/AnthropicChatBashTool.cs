@@ -4,7 +4,7 @@
 	{
 		public AnthropicChatBashTool()
 		{
-			Type = "bash_20250124";
+			Type = AnthropicChatToolTypes.Bash20250124;
 		}
 	}
 }

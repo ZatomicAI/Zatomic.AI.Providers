@@ -15,7 +15,7 @@ namespace Zatomic.AI.Providers.Anthropic
 
 		public AnthropicChatComputerUseTool()
 		{
-			Type = "computer_20250124";
+			Type = AnthropicChatToolTypes.Computer20251124;
 		}
 	}
 }

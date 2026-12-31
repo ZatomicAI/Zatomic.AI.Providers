@@ -12,7 +12,7 @@ namespace Zatomic.AI.Providers.Anthropic
 
 		public AnthropicChatCustomTool()
 		{
-			Type = "custom";
+			Type = AnthropicChatToolTypes.Custom;
 		}
 	}
 }
