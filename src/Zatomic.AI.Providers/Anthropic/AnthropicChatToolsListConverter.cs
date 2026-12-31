@@ -19,9 +19,13 @@ namespace Zatomic.AI.Providers.Anthropic
 				var type = token["type"]?.Value<string>();
 
 				if (type == AnthropicChatToolTypes.Custom) item = token.ToObject<AnthropicChatCustomTool>(serializer);
-				else if (type.StartsWith("computer_", StringComparison.Ordinal)) item = token.ToObject<AnthropicChatComputerUseTool>(serializer);
 				else if (type.StartsWith("bash_", StringComparison.Ordinal)) item = token.ToObject<AnthropicChatBashTool>(serializer);
+				else if (type.StartsWith("code_execution_", StringComparison.Ordinal)) item = token.ToObject<AnthropicChatCodeExecutionTool>(serializer);
+				else if (type.StartsWith("computer_toolset_", StringComparison.Ordinal)) item = token.ToObject<AnthropicChatComputerToolsetTool>(serializer);
+				else if (type.StartsWith("computer_", StringComparison.Ordinal)) item = token.ToObject<AnthropicChatComputerUseTool>(serializer);
+				else if (type.StartsWith("memory_", StringComparison.Ordinal)) item = token.ToObject<AnthropicChatMemoryTool>(serializer);
 				else if (type.StartsWith("text_editor_", StringComparison.Ordinal)) item = token.ToObject<AnthropicChatTextEditorTool>(serializer);
+				else if (type.StartsWith("web_fetch_", StringComparison.Ordinal)) item = token.ToObject<AnthropicChatWebFetchTool>(serializer);
 				else if (type.StartsWith("web_search_", StringComparison.Ordinal)) item = token.ToObject<AnthropicChatWebSearchTool>(serializer);
 				else throw new JsonSerializationException($"Unknown content type: {type}");
 

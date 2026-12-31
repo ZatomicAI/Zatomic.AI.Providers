@@ -14,12 +14,15 @@ namespace Zatomic.AI.Providers.Anthropic
 		[JsonProperty("max_uses", NullValueHandling = NullValueHandling.Ignore)]
 		public int? MaxUses { get; set; }
 
+		[JsonProperty("response_inclusion", NullValueHandling = NullValueHandling.Ignore)]
+		public string ResponseInclusion { get; set; }
+
 		[JsonProperty("user_location", NullValueHandling = NullValueHandling.Ignore)]
 		public AnthropicChatUserLocation UserLocation { get; set; }
 
 		public AnthropicChatWebSearchTool()
 		{
-			Type = AnthropicChatToolTypes.WebSearch20250305;
+			Type = AnthropicChatToolTypes.WebSearch20260318;
 		}
 	}
 }
