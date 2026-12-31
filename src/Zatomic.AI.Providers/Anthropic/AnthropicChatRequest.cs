@@ -89,6 +89,7 @@ namespace Zatomic.AI.Providers.Anthropic
 		public void ClearMessages()
 		{
 			Messages.Clear();
+			System = null;
 		}
 
 		private void AddImageMessage(string role, string content, string imageUrl)

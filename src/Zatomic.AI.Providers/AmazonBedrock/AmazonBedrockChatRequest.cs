@@ -59,6 +59,7 @@ namespace Zatomic.AI.Providers.AmazonBedrock
 		public void ClearMessages()
 		{
 			Messages.Clear();
+			System = null;
 		}
 
 		private void AddMessage(string role, string content)

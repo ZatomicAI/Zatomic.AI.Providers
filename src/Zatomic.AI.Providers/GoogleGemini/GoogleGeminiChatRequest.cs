@@ -88,6 +88,7 @@ namespace Zatomic.AI.Providers.GoogleGemini
 		public void ClearMessages()
 		{
 			Contents.Clear();
+			SystemInstruction = null;
 		}
 
 		private void AddImageMessage(string role, string content, string mimeType, string data)
