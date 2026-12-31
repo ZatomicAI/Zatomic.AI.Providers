@@ -121,7 +121,6 @@ namespace Zatomic.AI.Providers.Anthropic
 				}
 
 				var streamComplete = false;
-				var chunk = "";
 				var inputTokens = 0;
 				var outputTokens = 0;
 				var stopwatch = Stopwatch.StartNew();
@@ -150,6 +149,8 @@ namespace Zatomic.AI.Providers.Anthropic
 						// Event messages start with "data: ", so that's why we substring the line at 6
 						if (!line.IsNullOrEmpty() && line.StartsWith("data: "))
 						{
+							var chunk = "";
+
 							// First deserialize to just get the type of event
 							var eventType = line.Substring(6).Deserialize<AnthropicChatStreamEventType>();
 
