@@ -16,7 +16,7 @@ namespace Zatomic.AI.Providers.Anthropic
 			{
 				AnthropicChatBaseContent item;
 
-				var type = token["type"]?.Value<string>();
+				var type = token["type"]?.Value<string>() ?? "";
 
 				if (type == "text") item = token.ToObject<AnthropicChatTextContent>(serializer);
 				else if (type == "image") item = token.ToObject<AnthropicChatImageContent>(serializer);
@@ -25,7 +25,7 @@ namespace Zatomic.AI.Providers.Anthropic
 				else if (type == "web_search_tool_result") item = token.ToObject<AnthropicChatWebSearchToolResultContent>(serializer);
 				else if (type == "thinking") item = token.ToObject<AnthropicChatThinkingContent>(serializer);
 				else if (type == "redacted_thinking") item = token.ToObject<AnthropicChatRedactedThinkingContent>(serializer);
-				else throw new JsonSerializationException($"Unknown content type: {type}");
+				else throw new JsonSerializationException($"Unknown type: {type}");
 
 				items.Add(item);
 			}

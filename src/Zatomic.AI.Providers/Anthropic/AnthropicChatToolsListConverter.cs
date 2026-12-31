@@ -16,7 +16,7 @@ namespace Zatomic.AI.Providers.Anthropic
 			{
 				AnthropicChatBaseTool item;
 
-				var type = token["type"]?.Value<string>();
+				var type = token["type"]?.Value<string>() ?? "";
 
 				if (type == AnthropicChatToolTypes.Custom) item = token.ToObject<AnthropicChatCustomTool>(serializer);
 				else if (type.StartsWith("bash_", StringComparison.Ordinal)) item = token.ToObject<AnthropicChatBashTool>(serializer);
@@ -27,7 +27,7 @@ namespace Zatomic.AI.Providers.Anthropic
 				else if (type.StartsWith("text_editor_", StringComparison.Ordinal)) item = token.ToObject<AnthropicChatTextEditorTool>(serializer);
 				else if (type.StartsWith("web_fetch_", StringComparison.Ordinal)) item = token.ToObject<AnthropicChatWebFetchTool>(serializer);
 				else if (type.StartsWith("web_search_", StringComparison.Ordinal)) item = token.ToObject<AnthropicChatWebSearchTool>(serializer);
-				else throw new JsonSerializationException($"Unknown tool type: {type}");
+				else throw new JsonSerializationException($"Unknown type: {type}");
 
 				items.Add(item);
 			}

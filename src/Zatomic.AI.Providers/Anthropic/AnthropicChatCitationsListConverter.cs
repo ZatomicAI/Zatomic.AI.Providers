@@ -16,13 +16,13 @@ namespace Zatomic.AI.Providers.Anthropic
 			{
 				AnthropicChatBaseCitation item;
 
-				var type = token["type"]?.Value<string>();
+				var type = token["type"]?.Value<string>() ?? "";
 
 				if (type == "char_location") item = token.ToObject<AnthropicChatCharacterLocationCitation>(serializer);
 				else if (type == "page_location") item = token.ToObject<AnthropicChatPageLocationCitation>(serializer);
 				else if (type == "content_block_location") item = token.ToObject<AnthropicChatContentBlockLocationCitation>(serializer);
 				else if (type == "web_search_result_location") item = token.ToObject<AnthropicChatWebSearchResultLocationCitation>(serializer);
-				else throw new JsonSerializationException($"Unknown content type: {type}");
+				else throw new JsonSerializationException($"Unknown type: {type}");
 
 				items.Add(item);
 			}
