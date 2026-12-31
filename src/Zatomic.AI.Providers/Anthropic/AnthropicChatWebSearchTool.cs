@@ -16,5 +16,10 @@ namespace Zatomic.AI.Providers.Anthropic
 
 		[JsonProperty("user_location", NullValueHandling = NullValueHandling.Ignore)]
 		public AnthropicChatUserLocation UserLocation { get; set; }
+
+		public AnthropicChatWebSearchTool()
+		{
+			Type = "web_search_20250305";
+		}
 	}
 }

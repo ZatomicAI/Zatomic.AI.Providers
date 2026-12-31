@@ -2,6 +2,9 @@
 {
 	public class AnthropicChatBashTool : AnthropicChatBaseTool
 	{
-		// Noting else to add at this time
+		public AnthropicChatBashTool()
+		{
+			Type = "bash_20250124";
+		}
 	}
 }

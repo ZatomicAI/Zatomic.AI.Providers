@@ -2,6 +2,9 @@
 {
 	public class AnthropicChatTextEditorTool : AnthropicChatBaseTool
 	{
-		// Noting else to add at this time
+		public AnthropicChatTextEditorTool()
+		{
+			Type = "text_editor_20250124";
+		}
 	}
 }

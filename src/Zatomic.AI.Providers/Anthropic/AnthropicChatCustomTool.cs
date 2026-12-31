@@ -9,5 +9,10 @@ namespace Zatomic.AI.Providers.Anthropic
 
 		[JsonProperty("input_schema")]
 		public AnthropicChatToolInputSchema InputSchema { get; set; }
+
+		public AnthropicChatCustomTool()
+		{
+			Type = "custom";
+		}
 	}
 }

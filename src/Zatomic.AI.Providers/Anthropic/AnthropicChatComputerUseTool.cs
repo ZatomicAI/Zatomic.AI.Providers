@@ -12,5 +12,10 @@ namespace Zatomic.AI.Providers.Anthropic
 
 		[JsonProperty("display_width_px")]
 		public int DisplayWidthPx { get; set; }
+
+		public AnthropicChatComputerUseTool()
+		{
+			Type = "computer_20250124";
+		}
 	}
 }
