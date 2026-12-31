@@ -9,7 +9,7 @@ namespace Zatomic.AI.Providers.xAI
 		public string FromDate { get; set; }
 
 		[JsonProperty("max_search_results", NullValueHandling = NullValueHandling.Ignore)]
-		public int MaxSearchResults { get; set; }
+		public int? MaxSearchResults { get; set; }
 
 		[JsonProperty("mode", NullValueHandling = NullValueHandling.Ignore)]
 		public string Mode { get; set; }

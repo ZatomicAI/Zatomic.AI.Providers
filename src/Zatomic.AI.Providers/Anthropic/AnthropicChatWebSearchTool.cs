@@ -12,7 +12,7 @@ namespace Zatomic.AI.Providers.Anthropic
 		public List<string> BlockedDomains { get; set; }
 
 		[JsonProperty("max_uses", NullValueHandling = NullValueHandling.Ignore)]
-		public int MaxUses { get; set; }
+		public int? MaxUses { get; set; }
 
 		[JsonProperty("user_location", NullValueHandling = NullValueHandling.Ignore)]
 		public AnthropicChatUserLocation UserLocation { get; set; }
