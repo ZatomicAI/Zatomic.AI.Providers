@@ -5,9 +5,15 @@ namespace Zatomic.AI.Providers.Anthropic
 {
 	public class AnthropicChatResponse
 	{
+		[JsonProperty("container")]
+		public AnthropicChatContainer Container { get; set; }
+
 		[JsonProperty("content")]
 		[JsonConverter(typeof(AnthropicChatContentListConverter))]
 		public List<AnthropicChatBaseContent> Content { get; set; }
+
+		[JsonProperty("diagnostics")]
+		public AnthropicChatDiagnosticsOutput Diagnostics { get; set; }
 
 		[JsonProperty("duration")]
 		public decimal? Duration { get; set; }
@@ -20,6 +26,9 @@ namespace Zatomic.AI.Providers.Anthropic
 
 		[JsonProperty("role")]
 		public string Role { get; set; }
+
+		[JsonProperty("stop_details")]
+		public AnthropicChatStopDetails StopDetails { get; set; }
 
 		[JsonProperty("stop_reason")]
 		public string StopReason { get; set; }

@@ -13,5 +13,8 @@ namespace Zatomic.AI.Providers.Anthropic
 
 		[JsonProperty("name")]
 		public string Name { get; set; }
+
+		[JsonProperty("toolset_name")]
+		public string ToolsetName { get; set; }
 	}
 }

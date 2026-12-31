@@ -16,6 +16,9 @@ namespace Zatomic.AI.Providers.Anthropic
 		[JsonProperty("end_block_index")]
 		public int EndBlockIndex { get; set; }
 
+		[JsonProperty("file_id")]
+		public string FileId { get; set; }
+
 		[JsonProperty("start_block_index")]
 		public int StartBlockIndex { get; set; }
 	}

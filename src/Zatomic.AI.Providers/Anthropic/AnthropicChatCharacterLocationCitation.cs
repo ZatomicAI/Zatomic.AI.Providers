@@ -16,6 +16,9 @@ namespace Zatomic.AI.Providers.Anthropic
 		[JsonProperty("end_char_index")]
 		public int EndCharIndex { get; set; }
 
+		[JsonProperty("file_id")]
+		public string FileId { get; set; }
+
 		[JsonProperty("start_char_index")]
 		public int StartCharIndex { get; set; }
 	}

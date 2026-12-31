@@ -16,6 +16,9 @@ namespace Zatomic.AI.Providers.Anthropic
 		[JsonProperty("end_page_number")]
 		public int EndPageNumber { get; set; }
 
+		[JsonProperty("file_id")]
+		public string FileId { get; set; }
+
 		[JsonProperty("start_page_number")]
 		public int StartPageNumber { get; set; }
 	}

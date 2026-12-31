@@ -5,6 +5,15 @@ namespace Zatomic.AI.Providers.Anthropic
 {
 	public class AnthropicChatRequest : BaseRequest, IChatRequest
 	{
+		[JsonProperty("container", NullValueHandling = NullValueHandling.Ignore)]
+		public AnthropicChatContainer Container { get; set; }
+
+		[JsonProperty("diagnostics", NullValueHandling = NullValueHandling.Ignore)]
+		public AnthropicChatDiagnosticsInput Diagnostics { get; set; }
+
+		[JsonProperty("inference_geo", NullValueHandling = NullValueHandling.Ignore)]
+		public string InferenceGeo { get; set; }
+
 		[JsonProperty("max_tokens")]
 		public int MaxTokens { get; set; }
 
