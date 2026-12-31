@@ -8,6 +8,9 @@ namespace Zatomic.AI.Providers.Anthropic
 		[JsonProperty("properties", NullValueHandling = NullValueHandling.Ignore)]
 		public JObject Properties { get; set; }
 
+		[JsonProperty("required", NullValueHandling = NullValueHandling.Ignore)]
+		public JArray Required { get; set; }
+
 		[JsonProperty("type")]
 		public string Type { get; set; }
 	}
