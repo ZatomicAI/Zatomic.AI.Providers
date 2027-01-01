@@ -2,10 +2,10 @@
 
 namespace Zatomic.AI.Providers.Anthropic
 {
-	public class AnthropicChatBashToolResultContent : AnthropicChatBaseContent
+	public class AnthropicChatBashCodeExecutionToolResultContent : AnthropicChatBaseContent
 	{
 		[JsonProperty("content")]
-		public AnthropicChatBashToolContent Content { get; set; }
+		public AnthropicChatBashCodeExecutionToolContent Content { get; set; }
 
 		[JsonProperty("tool_use_id")]
 		public string ToolUseId { get; set; }

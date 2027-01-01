@@ -1,11 +1,12 @@
-﻿using Newtonsoft.Json;
+﻿using System.Collections.Generic;
+using Newtonsoft.Json;
 
 namespace Zatomic.AI.Providers.Anthropic
 {
-	public class AnthropicChatBashToolContent
+	public class AnthropicChatBashCodeExecutionToolContent
 	{
 		[JsonProperty("content")]
-		public AnthropicChatBashBlockContent Content { get; set; }
+		public List<AnthropicChatBashCodeExecutionBlockContent> Content { get; set; }
 
 		[JsonProperty("return_code")]
 		public int ReturnCode { get; set; }
@@ -18,5 +19,10 @@ namespace Zatomic.AI.Providers.Anthropic
 
 		[JsonProperty("type")]
 		public string Type { get; set; }
+
+		public AnthropicChatBashCodeExecutionToolContent()
+		{
+			Content = new List<AnthropicChatBashCodeExecutionBlockContent>();
+		}
 	}
 }
