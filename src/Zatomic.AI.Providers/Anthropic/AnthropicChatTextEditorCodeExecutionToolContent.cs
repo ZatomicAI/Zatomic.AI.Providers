@@ -8,6 +8,12 @@ namespace Zatomic.AI.Providers.Anthropic
 		[JsonProperty("content", NullValueHandling = NullValueHandling.Ignore)]
 		public string Content { get; set; }
 
+		[JsonProperty("error_code", NullValueHandling = NullValueHandling.Ignore)]
+		public string ErrorCode { get; set; }
+
+		[JsonProperty("error_message", NullValueHandling = NullValueHandling.Ignore)]
+		public string ErrorMessage { get; set; }
+
 		[JsonProperty("file_type", NullValueHandling = NullValueHandling.Ignore)]
 		public string FileType { get; set; }
 
@@ -44,6 +50,11 @@ namespace Zatomic.AI.Providers.Anthropic
 		public AnthropicChatTextEditorCodeExecutionToolContent()
 		{
 			Lines = new List<string>();
+		}
+
+		public bool ShouldSerializeLines()
+		{
+			return Lines?.Count > 0;
 		}
 	}
 }

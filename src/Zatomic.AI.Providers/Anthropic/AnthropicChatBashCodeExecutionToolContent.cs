@@ -5,16 +5,19 @@ namespace Zatomic.AI.Providers.Anthropic
 {
 	public class AnthropicChatBashCodeExecutionToolContent
 	{
-		[JsonProperty("content")]
+		[JsonProperty("content", NullValueHandling = NullValueHandling.Ignore)]
 		public List<AnthropicChatBashCodeExecutionBlockContent> Content { get; set; }
 
-		[JsonProperty("return_code")]
-		public int ReturnCode { get; set; }
+		[JsonProperty("error_code", NullValueHandling = NullValueHandling.Ignore)]
+		public string ErrorCode { get; set; }
 
-		[JsonProperty("stderr")]
+		[JsonProperty("return_code", NullValueHandling = NullValueHandling.Ignore)]
+		public int? ReturnCode { get; set; }
+
+		[JsonProperty("stderr", NullValueHandling = NullValueHandling.Ignore)]
 		public string Stderr { get; set; }
 
-		[JsonProperty("stdout")]
+		[JsonProperty("stdout", NullValueHandling = NullValueHandling.Ignore)]
 		public string Stdout { get; set; }
 
 		[JsonProperty("type")]
@@ -23,6 +26,11 @@ namespace Zatomic.AI.Providers.Anthropic
 		public AnthropicChatBashCodeExecutionToolContent()
 		{
 			Content = new List<AnthropicChatBashCodeExecutionBlockContent>();
+		}
+
+		public bool ShouldSerializeContent()
+		{
+			return ErrorCode == null;
 		}
 	}
 }

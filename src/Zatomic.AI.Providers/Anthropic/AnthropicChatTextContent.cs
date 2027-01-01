@@ -5,7 +5,7 @@ namespace Zatomic.AI.Providers.Anthropic
 {
 	public class AnthropicChatTextContent : AnthropicChatBaseContent
 	{
-		[JsonProperty("citations")]
+		[JsonProperty("citations", NullValueHandling = NullValueHandling.Ignore)]
 		[JsonConverter(typeof(AnthropicChatCitationsListConverter))]
 		public List<AnthropicChatBaseCitation> Citations { get; set; }
 

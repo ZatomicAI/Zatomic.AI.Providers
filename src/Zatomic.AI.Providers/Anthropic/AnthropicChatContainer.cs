@@ -13,10 +13,5 @@ namespace Zatomic.AI.Providers.Anthropic
 
 		[JsonProperty("skills", NullValueHandling = NullValueHandling.Ignore)]
 		public List<AnthropicChatContainerSkill> Skills { get; set; }
-
-		public AnthropicChatContainer()
-		{
-			Skills = new List<AnthropicChatContainerSkill>();
-		}
 	}
 }

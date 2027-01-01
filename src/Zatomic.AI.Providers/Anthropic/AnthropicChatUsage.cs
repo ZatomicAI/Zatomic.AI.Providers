@@ -4,16 +4,16 @@ namespace Zatomic.AI.Providers.Anthropic
 {
 	public class AnthropicChatUsage
 	{
-		[JsonProperty("cache_creation_input_tokens")]
+		[JsonProperty("cache_creation_input_tokens", NullValueHandling = NullValueHandling.Ignore)]
 		public int CacheCreationInputTokens { get; set; }
 
-		[JsonProperty("cache_read_input_tokens")]
+		[JsonProperty("cache_read_input_tokens", NullValueHandling = NullValueHandling.Ignore)]
 		public int CacheReadInputTokens { get; set; }
 
 		[JsonProperty("inference_geo")]
 		public string InferenceGeo { get; set; }
 
-		[JsonProperty("input_tokens")]
+		[JsonProperty("input_tokens", NullValueHandling = NullValueHandling.Ignore)]
 		public int InputTokens { get; set; }
 
 		[JsonProperty("output_tokens")]

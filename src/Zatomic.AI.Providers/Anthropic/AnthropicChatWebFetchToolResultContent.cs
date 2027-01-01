@@ -4,6 +4,9 @@ namespace Zatomic.AI.Providers.Anthropic
 {
 	public class AnthropicChatWebFetchToolResultContent : AnthropicChatBaseContent
 	{
+		[JsonProperty("caller", NullValueHandling = NullValueHandling.Ignore)]
+		public AnthropicChatToolCaller Caller { get; set; }
+
 		[JsonProperty("content")]
 		public AnthropicChatWebFetchToolContent Content { get; set; }
 
