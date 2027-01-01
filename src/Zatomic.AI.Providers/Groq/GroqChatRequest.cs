@@ -39,7 +39,7 @@ namespace Zatomic.AI.Providers.Groq
 		public GroqChatSearchSettings SearchSettings { get; set; }
 
 		[JsonProperty("seed", NullValueHandling = NullValueHandling.Ignore)]
-		public decimal? Seed { get; set; }
+		public int? Seed { get; set; }
 
 		[JsonProperty("service_tier", NullValueHandling = NullValueHandling.Ignore)]
 		public string ServiceTier { get; set; }
